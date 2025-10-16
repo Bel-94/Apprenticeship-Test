@@ -35,3 +35,8 @@ if __name__ == "__main__":
     ]
     for arr, expected in tests:
         print(arr, "->", second_largest(arr), "expected:", expected)
+
+# In this code # We do a single pass tracking largest and second.
+# When a new largest is found, the old largest becomes second.
+# We ignore duplicates of the largest so the second-largest must be distinct.
+# This is O(n) time and O(1) space.
