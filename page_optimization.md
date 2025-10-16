@@ -1,6 +1,6 @@
-# Question 2 — Optimize a Slow-Loading Page
+# Optimize a Slow-Loading Page
 
-Explain at least 3 causes and their fixes.
+Explain at least 3 causes and their fixes. 
 
 ---
 
